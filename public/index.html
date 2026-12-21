@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="和朋友不同设备实时联机的炸金花网页游戏：逐局设置强制闷牌轮数，固定筹码 10/20/50/100，奖池封顶 5000 分自动开牌，共 24 局。">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>炸金花 · 好友牌局</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="loading-screen">
+      <div class="loading-mark">♠</div>
+      <p>正在进入牌桌…</p>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="assertive" aria-atomic="false"></div>
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+  <noscript>
+    <div class="noscript">需要启用 JavaScript 才能进入牌局。</div>
+  </noscript>
+  <script src="/app.js" defer></script>
+</body>
+</html>

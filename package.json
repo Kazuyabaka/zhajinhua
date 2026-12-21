@@ -1,0 +1,13 @@
+{
+  "name": "zhajinhua",
+  "version": "1.0.0",
+  "private": true,
+  "description": "好友联机炸金花：逐局设置强制闷牌轮数，实时比牌，积分排名。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18 <25"
+  }
+}
